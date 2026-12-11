@@ -1,0 +1,2447 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-11T00:00:00.000Z"
+ },
+ "title": "voio · app",
+ "launch": {
+  "view": "canvas",
+  "page": "ipad"
+ },
+ "pages": [
+  {
+   "id": "ipad",
+   "name": "iPad · öneri"
+  },
+  {
+   "id": "ipad-today",
+   "name": "iPad · bugün"
+  },
+  {
+   "id": "iphone",
+   "name": "iPhone · mevcut"
+  }
+ ],
+ "boards": {
+  "iPad-Rules.dc.html": {
+   "x": 0,
+   "y": 420,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "iPad layout rules · three widths"
+  },
+  "iPad-Editor-Landscape.dc.html": {
+   "x": 0,
+   "y": 2114,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · landscape · nothing selected"
+  },
+  "iPad-Editor-Clip.dc.html": {
+   "x": 1290,
+   "y": 2114,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · a clip selected · Clip tab"
+  },
+  "iPad-Editor-Adjust.dc.html": {
+   "x": 2580,
+   "y": 2114,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · a clip selected · Adjust tab"
+  },
+  "iPad-Editor-Filters.dc.html": {
+   "x": 3870,
+   "y": 2114,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · a clip selected · Filters tab"
+  },
+  "iPad-Editor-Text.dc.html": {
+   "x": 0,
+   "y": 3148,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Text"
+  },
+  "iPad-Editor-Captions.dc.html": {
+   "x": 1290,
+   "y": 3148,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Captions · look"
+  },
+  "iPad-Editor-CaptionWords.dc.html": {
+   "x": 2580,
+   "y": 3148,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Captions · words"
+  },
+  "iPad-Editor-Sound.dc.html": {
+   "x": 3870,
+   "y": 3148,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Sound"
+  },
+  "iPad-Editor-Dubbing.dc.html": {
+   "x": 0,
+   "y": 4182,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Dubbing"
+  },
+  "iPad-Editor-TrimCut.dc.html": {
+   "x": 1290,
+   "y": 4182,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Trim/Cut (AI)"
+  },
+  "iPad-Editor-Export.dc.html": {
+   "x": 2580,
+   "y": 4182,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · Export (⌘E), a form sheet"
+  },
+  "iPad-Editor-MenuBar.dc.html": {
+   "x": 3870,
+   "y": 4182,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · menu bar, Clip menu (pointer at the top edge)"
+  },
+  "iPad-Editor-Portrait.dc.html": {
+   "x": 0,
+   "y": 5756,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Editor · portrait · nothing selected"
+  },
+  "iPad-Editor-Portrait-Clip.dc.html": {
+   "x": 914,
+   "y": 5756,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Editor · portrait · a clip selected, inspector floats"
+  },
+  "iPad-Editor-Compact.dc.html": {
+   "x": 1828,
+   "y": 5756,
+   "w": 600,
+   "h": 834,
+   "page": "ipad",
+   "title": "Editor · compact window, 600 pt (Split View / Stage Manager)"
+  },
+  "iPad-Home-Landscape.dc.html": {
+   "x": 0,
+   "y": 7826,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Home · landscape · sidebar shown"
+  },
+  "iPad-Home-Portrait.dc.html": {
+   "x": 1290,
+   "y": 7826,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Home · portrait · sidebar hidden"
+  },
+  "iPad-Home-Drop.dc.html": {
+   "x": 2204,
+   "y": 7826,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Home · a video dragged in from Photos"
+  },
+  "iPad-AllTools.dc.html": {
+   "x": 3494,
+   "y": 7826,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "All tools · a sidebar page"
+  },
+  "iPad-Projects.dc.html": {
+   "x": 0,
+   "y": 9236,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Your Projects · a sidebar page, a project's menu"
+  },
+  "iPad-Settings.dc.html": {
+   "x": 1290,
+   "y": 9236,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Settings · a popover from the account row"
+  },
+  "iPad-Help.dc.html": {
+   "x": 2580,
+   "y": 9236,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Help · a side panel; Home stays usable"
+  },
+  "iPad-IdeaSheet.dc.html": {
+   "x": 3870,
+   "y": 9236,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Video idea · a two-pane form sheet"
+  },
+  "iPad-Welcome.dc.html": {
+   "x": 0,
+   "y": 10810,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "First launch · Welcome video, landscape"
+  },
+  "iPad-QuickEdit-Setup.dc.html": {
+   "x": 1290,
+   "y": 10810,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Quick Edit · set-up in one two-pane sheet"
+  },
+  "iPad-SpokenLanguage.dc.html": {
+   "x": 2580,
+   "y": 10810,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "New project · spoken language, a form sheet (landscape)"
+  },
+  "iPad-Paywall.dc.html": {
+   "x": 3870,
+   "y": 10810,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Paywall · Adapty flow in a phone-width sheet"
+  },
+  "iPadToday-01-Onboarding-Welcome.dc.html": {
+   "x": 0,
+   "y": 420,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad-today",
+   "title": "First launch · Welcome video in the iPhone window"
+  },
+  "iPadToday-02-Onboarding-Quiz.dc.html": {
+   "x": 914,
+   "y": 420,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad-today",
+   "title": "Onboarding · Adapty question in the iPhone window"
+  },
+  "iPadToday-03-Home-Portrait.dc.html": {
+   "x": 1828,
+   "y": 420,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad-today",
+   "title": "Home · portrait"
+  },
+  "iPadToday-04-Home-Landscape.dc.html": {
+   "x": 2742,
+   "y": 420,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad-today",
+   "title": "Home · landscape"
+  },
+  "iPadToday-05-Language-Landscape.dc.html": {
+   "x": 4032,
+   "y": 420,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad-today",
+   "title": "New project · spoken language sheet, landscape"
+  },
+  "iPadToday-06-Editor-Portrait.dc.html": {
+   "x": 0,
+   "y": 2050,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad-today",
+   "title": "Editor · portrait"
+  },
+  "iPadToday-07-Editor-Landscape.dc.html": {
+   "x": 914,
+   "y": 2050,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad-today",
+   "title": "Editor · landscape"
+  },
+  "iPhone-01-Home-Top.dc.html": {
+   "x": 0,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · top"
+  },
+  "iPhone-02-Home-Ideas-ShortsPosts.dc.html": {
+   "x": 462,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · ideas grid, Shorts & posts tab"
+  },
+  "iPhone-03-Home-Ideas-HeaderHidden.dc.html": {
+   "x": 924,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · scrolled, header hidden"
+  },
+  "iPhone-04-Home-Ideas-Stories.dc.html": {
+   "x": 1386,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · ideas grid, Stories tab"
+  },
+  "iPhone-05-Home-Ideas-VideoEdits.dc.html": {
+   "x": 1848,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · ideas grid, Video edits tab"
+  },
+  "iPhone-06-Home-PullDownSearch.dc.html": {
+   "x": 2310,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · pull-down search revealed"
+  },
+  "iPhone-07-Home-Search-Results.dc.html": {
+   "x": 2772,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Home · search results ('caption')"
+  },
+  "iPhone-21-Home-IdeaPill-Sheet.dc.html": {
+   "x": 3234,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "'What's your idea?' pill → idea chat sheet"
+  },
+  "iPhone-22-Home-IdeaPill-Keyboard.dc.html": {
+   "x": 3696,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Idea chat sheet · input focused"
+  },
+  "iPhone-23-Home-IdeaCard-Sheet-ProEdit.dc.html": {
+   "x": 4158,
+   "y": 420,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Idea card sheet · 'Pro edit in one tap' (video chain)"
+  },
+  "iPhone-24-Home-IdeaCard-Sheet-SellCar.dc.html": {
+   "x": 0,
+   "y": 1714,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Idea card sheet · 'Video to sell your car' (4 steps)"
+  },
+  "iPhone-08-Projects-Drawer.dc.html": {
+   "x": 0,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Your Projects drawer (one existing project)"
+  },
+  "iPhone-09-Projects-ProjectMenu.dc.html": {
+   "x": 462,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Project menu sheet (… on a project row)"
+  },
+  "iPhone-10-Projects-ProjectMenu-SocialPost.dc.html": {
+   "x": 924,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Project menu · Social Post expanded"
+  },
+  "iPhone-11-Projects-Rename-Dialog.dc.html": {
+   "x": 1386,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Rename project dialog"
+  },
+  "iPhone-12-AiJobs-Empty.dc.html": {
+   "x": 1848,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "AI Jobs screen (empty)"
+  },
+  "iPhone-86-Projects-Drawer-WithNewProject.dc.html": {
+   "x": 2310,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Your Projects drawer · with the new project"
+  },
+  "iPhone-102-Projects-Menu-NewProject.dc.html": {
+   "x": 2772,
+   "y": 3388,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Project menu · for the user's own project"
+  },
+  "iPhone-13-Settings-Sheet.dc.html": {
+   "x": 0,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Settings sheet (avatar)"
+  },
+  "iPhone-14-Settings-Language.dc.html": {
+   "x": 462,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Settings · App language sheet"
+  },
+  "iPhone-15-Settings-AiDataSharing.dc.html": {
+   "x": 924,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Settings · AI data sharing (consent sheet)"
+  },
+  "iPhone-16-Subscription-AdaptyFlow-Intro.dc.html": {
+   "x": 1386,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Subscription → Adapty flow intro"
+  },
+  "iPhone-17-Subscription-AdaptyFlow-Quiz.dc.html": {
+   "x": 1848,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Subscription flow · creator-type quiz"
+  },
+  "iPhone-18-Subscription-Paywall.dc.html": {
+   "x": 2310,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Subscription flow · paywall (Pro)"
+  },
+  "iPhone-19-Subscription-AllPlans.dc.html": {
+   "x": 2772,
+   "y": 5062,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Subscription flow · all plans paywall"
+  },
+  "iPhone-20-Help-IdeaChat-FromSettings.dc.html": {
+   "x": 0,
+   "y": 6736,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Help → 'What's your idea?' chat sheet"
+  },
+  "iPhone-53-NewProject-SpokenLanguage.dc.html": {
+   "x": 0,
+   "y": 8410,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "New project · Select spoken language sheet"
+  },
+  "iPhone-26-Picker-ChooseVideo-CameraRoll.dc.html": {
+   "x": 0,
+   "y": 10084,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "In-app 'Choose a Video' picker · Camera Roll tab"
+  },
+  "iPhone-27-Picker-ChooseVideo-AiContent.dc.html": {
+   "x": 462,
+   "y": 10084,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "In-app picker · AI Content tab (generate composer)"
+  },
+  "iPhone-28-Picker-SystemPhotos.dc.html": {
+   "x": 924,
+   "y": 10084,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "System photo picker (from the '+' tile)"
+  },
+  "iPhone-31-Picker-VideoPreview-UseThis.dc.html": {
+   "x": 1386,
+   "y": 10084,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Picker · video preview ('Use this video')"
+  },
+  "iPhone-41-AllTools-Top.dc.html": {
+   "x": 0,
+   "y": 11758,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "All tools sheet · top"
+  },
+  "iPhone-42-AllTools-Scrolled.dc.html": {
+   "x": 462,
+   "y": 11758,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "All tools sheet · scrolled to the end"
+  },
+  "iPhone-25-Tool-Shorts-Step1-Video.dc.html": {
+   "x": 0,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Shorts (Long Video to Shorts) · step 1 Video"
+  },
+  "iPhone-29-Tool-Shorts-Step2-Settings.dc.html": {
+   "x": 462,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Shorts · step 2 Settings"
+  },
+  "iPhone-30-Tool-Shorts-Step2-CaptionsPanel.dc.html": {
+   "x": 924,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Shorts · step 2, Captions tile panel"
+  },
+  "iPhone-32-Tool-Captions-PickLook.dc.html": {
+   "x": 1386,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Captions · pick a caption look"
+  },
+  "iPhone-33-Tool-QuickEdit-Step1-Video.dc.html": {
+   "x": 1848,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Quick Edit · step 1 Video"
+  },
+  "iPhone-34-Tool-QuickEdit-Step2-Settings.dc.html": {
+   "x": 2310,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Quick Edit · step 2 Set up your AI edit"
+  },
+  "iPhone-35-Tool-QuickEdit-Step2-TrimPanel.dc.html": {
+   "x": 2772,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Quick Edit · step 2, Trim tile panel"
+  },
+  "iPhone-36-Tool-Trim-MultiPicker.dc.html": {
+   "x": 3234,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Trim · system multi-picker (up to 10 videos)"
+  },
+  "iPhone-37-Tool-Trim-Main.dc.html": {
+   "x": 3696,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Trim tool · 2 clips joined, paused at 0:00"
+  },
+  "iPhone-38-Tool-Trim-Playing.dc.html": {
+   "x": 4158,
+   "y": 13432,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Trim tool · playing"
+  },
+  "iPhone-39-Tool-Trim-CutMarked.dc.html": {
+   "x": 0,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Trim tool · split + one part cut"
+  },
+  "iPhone-40-Tool-Trim-DiscardSheet.dc.html": {
+   "x": 462,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Trim tool · 'Discard your cuts?' sheet"
+  },
+  "iPhone-43-Tool-AutoZoom-Intro.dc.html": {
+   "x": 924,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Auto Zoom · tool intro page"
+  },
+  "iPhone-44-Tool-Teleprompter-MicAlert.dc.html": {
+   "x": 1386,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Teleprompter · 'Microphone Access Needed' alert"
+  },
+  "iPhone-45-Tool-Teleprompter-NoCamera.dc.html": {
+   "x": 1848,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Teleprompter · camera page (no camera in simulator)"
+  },
+  "iPhone-46-Tool-Teleprompter-WritingAssistant.dc.html": {
+   "x": 2310,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Teleprompter · Writing Assistant (Edit)"
+  },
+  "iPhone-47-Tool-Teleprompter-Properties.dc.html": {
+   "x": 2772,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Teleprompter · Properties sheet"
+  },
+  "iPhone-48-Tool-Voiceover-Setup.dc.html": {
+   "x": 3234,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "AI Voiceover · setup page"
+  },
+  "iPhone-49-Tool-Voiceover-VoicePanel.dc.html": {
+   "x": 3696,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "AI Voiceover · Voice panel"
+  },
+  "iPhone-50-Tool-AddMusic-Intro.dc.html": {
+   "x": 4158,
+   "y": 14726,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Music · tool intro page"
+  },
+  "iPhone-51-Tool-Dubbing-Intro.dc.html": {
+   "x": 0,
+   "y": 16020,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Dubbing · tool intro page (Credits)"
+  },
+  "iPhone-52-Tool-RemoveNoise-Intro.dc.html": {
+   "x": 462,
+   "y": 16020,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Remove Noise · tool intro page"
+  },
+  "iPhone-54-Editor-Main-Playing.dc.html": {
+   "x": 0,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · just opened (auto-playing)"
+  },
+  "iPhone-55-Editor-Main-Paused.dc.html": {
+   "x": 462,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · main, paused (no selection)"
+  },
+  "iPhone-56-Editor-Timeline-NearStart.dc.html": {
+   "x": 924,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · timeline near 0:00 with lane labels"
+  },
+  "iPhone-57-Editor-ClipSelected.dc.html": {
+   "x": 1386,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · video clip selected (clip action bar)"
+  },
+  "iPhone-58-Editor-ClipSelected-ToolbarEnd.dc.html": {
+   "x": 1848,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · clip action bar scrolled to the end"
+  },
+  "iPhone-59-Editor-ClipSelected-ToolbarMiddle.dc.html": {
+   "x": 2310,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · clip action bar, middle"
+  },
+  "iPhone-60-Editor-Clip-Adjust-AdjustTab.dc.html": {
+   "x": 2772,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Adjust sheet, Adjust tab"
+  },
+  "iPhone-61-Editor-Clip-Adjust-WhiteBalance.dc.html": {
+   "x": 3234,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Adjust sheet, White Balance tab"
+  },
+  "iPhone-62-Editor-Clip-Adjust-HSL.dc.html": {
+   "x": 3696,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Adjust sheet, HSL tab"
+  },
+  "iPhone-63-Editor-Clip-Adjust-Style.dc.html": {
+   "x": 4158,
+   "y": 17914,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Adjust sheet, Style tab"
+  },
+  "iPhone-64-Editor-Clip-Ratio.dc.html": {
+   "x": 0,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Ratio sheet"
+  },
+  "iPhone-65-Editor-Clip-Volume.dc.html": {
+   "x": 462,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Volume sheet"
+  },
+  "iPhone-66-Editor-Clip-Speed.dc.html": {
+   "x": 924,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Speed sheet"
+  },
+  "iPhone-67-Editor-Clip-Dub-Screen.dc.html": {
+   "x": 1386,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · AI Dubbing screen"
+  },
+  "iPhone-68-Editor-Clip-ZoomMode.dc.html": {
+   "x": 1848,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Zoom mode (manual zooms)"
+  },
+  "iPhone-69-Editor-Clip-Zoom-EditSheet.dc.html": {
+   "x": 2310,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Zoom edit sheet (level + curve)"
+  },
+  "iPhone-70-Editor-Clip-Filters.dc.html": {
+   "x": 2772,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · Filters sheet"
+  },
+  "iPhone-71-Editor-Clip-Fit-Toggled.dc.html": {
+   "x": 3234,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Clip · after tapping Fit (fit toggled)"
+  },
+  "iPhone-72-Editor-UndoRedo-BothEnabled.dc.html": {
+   "x": 3696,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · after Undo (undo + redo both enabled)"
+  },
+  "iPhone-73-Editor-Toast-NoSpeech.dc.html": {
+   "x": 4158,
+   "y": 19208,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · 'couldn't hear any speech' toast"
+  },
+  "iPhone-74-Editor-Toolbar-End.dc.html": {
+   "x": 0,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · main toolbar scrolled to the end"
+  },
+  "iPhone-75-Editor-AddMenu.dc.html": {
+   "x": 462,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · + Add menu"
+  },
+  "iPhone-76-Editor-AddText-Empty.dc.html": {
+   "x": 924,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Text screen · empty (Style tab)"
+  },
+  "iPhone-77-Editor-AddText-Typing.dc.html": {
+   "x": 1386,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Text · typing with keyboard"
+  },
+  "iPhone-78-Editor-AddText-StyleTab.dc.html": {
+   "x": 1848,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Text · Style tab with text"
+  },
+  "iPhone-79-Editor-AddText-FontTab.dc.html": {
+   "x": 2310,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Text · Font tab"
+  },
+  "iPhone-80-Editor-AddText-ColourTab.dc.html": {
+   "x": 2772,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Text · Colour tab"
+  },
+  "iPhone-81-Editor-AddText-HighlightTab.dc.html": {
+   "x": 3234,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Add Text · Highlight tab (Box on)"
+  },
+  "iPhone-82-Editor-Text-AddedSelected.dc.html": {
+   "x": 3696,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · text added, text item selected in timeline"
+  },
+  "iPhone-83-Editor-Sound-Effects.dc.html": {
+   "x": 4158,
+   "y": 20502,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Sound screen · Effects tab"
+  },
+  "iPhone-84-Editor-Sound-AiMusic.dc.html": {
+   "x": 0,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Sound screen · AI Music tab"
+  },
+  "iPhone-85-Editor-Sound-Voiceover.dc.html": {
+   "x": 462,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Sound screen · Voiceover tab"
+  },
+  "iPhone-87-Editor-Sound-EffectSelected.dc.html": {
+   "x": 924,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Sound screen · effect selected (mini player)"
+  },
+  "iPhone-88-Editor-Timeline-SoundAdded.dc.html": {
+   "x": 1386,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · sound effect added (audio lane)"
+  },
+  "iPhone-89-Editor-EditPanel-Max.dc.html": {
+   "x": 1848,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · edit panel dragged to its largest height"
+  },
+  "iPhone-90-Editor-EditPanel-Min.dc.html": {
+   "x": 2310,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · edit panel dragged to its smallest height"
+  },
+  "iPhone-91-Editor-Timeline-FourLanes-TextSelected.dc.html": {
+   "x": 2772,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · 4-lane timeline (Caption, Media, Audio, Text), text selected"
+  },
+  "iPhone-92-Editor-Main-FourLanes-DefaultHeight.dc.html": {
+   "x": 3234,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit Studio · main state with text + sound, default panel height"
+  },
+  "iPhone-93-Editor-AutoZoom-Mode-VisionError.dc.html": {
+   "x": 3696,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Auto Zoom tool · zoom mode + 'couldn't read the picture' toast"
+  },
+  "iPhone-94-Editor-AiTrimCut-NothingToTrim.dc.html": {
+   "x": 4158,
+   "y": 21796,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "AI Trim/Cut · 'Nothing to trim' result"
+  },
+  "iPhone-95-Editor-Censor-ToggledOn.dc.html": {
+   "x": 0,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Censor tool · toggled on (toast only)"
+  },
+  "iPhone-96-Editor-Denoise-AiConsentSheet.dc.html": {
+   "x": 462,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Denoise tool · AI consent sheet"
+  },
+  "iPhone-97-Editor-Captions-LanguageSheet.dc.html": {
+   "x": 924,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Captions tool · spoken-language sheet (Generate)"
+  },
+  "iPhone-98-Editor-Canvas-Sheet.dc.html": {
+   "x": 1386,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Canvas tool · Aspect Ratio + Content Fit sheet"
+  },
+  "iPhone-99-Editor-Canvas-16x9Preview.dc.html": {
+   "x": 1848,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Canvas tool · 16:9 previewed (before Apply)"
+  },
+  "iPhone-103-Editor-Add-StickerSheet.dc.html": {
+   "x": 2310,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "+ → Sticker · emoji grid sheet"
+  },
+  "iPhone-104-Editor-Sticker-Selected.dc.html": {
+   "x": 2772,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Sticker added and selected"
+  },
+  "iPhone-105-Editor-Sticker-EditSheet.dc.html": {
+   "x": 3234,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Sticker · Edit (swap emoji)"
+  },
+  "iPhone-106-Editor-PanelHandle-Tooltip.dc.html": {
+   "x": 3696,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Edit panel handle · tap tooltip"
+  },
+  "iPhone-107-Editor-AddMedia-AiContent.dc.html": {
+   "x": 4158,
+   "y": 23090,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "+ → Add Media · AI Content tab (empty)"
+  },
+  "iPhone-108-Editor-AddMedia-CameraRoll.dc.html": {
+   "x": 0,
+   "y": 24384,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "+ → Add Media · Camera Roll tab"
+  },
+  "iPhone-109-Editor-AddMedia-Stickers.dc.html": {
+   "x": 462,
+   "y": 24384,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "+ → Add Media · Stickers tab (animated overlay stickers)"
+  },
+  "iPhone-110-Editor-AddMedia-Stock.dc.html": {
+   "x": 924,
+   "y": 24384,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "+ → Add Media · Stock tab"
+  },
+  "iPhone-111-Editor-PreviewExpanded-Button.dc.html": {
+   "x": 1386,
+   "y": 24384,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Preview expand button · panel collapsed"
+  },
+  "iPhone-112-Editor-Exit-UnsavedChanges.dc.html": {
+   "x": 1848,
+   "y": 24384,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Leaving the editor · Unsaved Changes action sheet"
+  },
+  "iPhone-100-Export-Screen-Top.dc.html": {
+   "x": 0,
+   "y": 26278,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Export screen · preview + ratio (top)"
+  },
+  "iPhone-101-Export-Screen-Scrolled.dc.html": {
+   "x": 462,
+   "y": 26278,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Export screen · ratio, resolution, frame fill (scrolled)"
+  }
+ },
+ "order": [
+  "iPad-Rules.dc.html",
+  "iPad-Editor-Landscape.dc.html",
+  "iPad-Editor-Clip.dc.html",
+  "iPad-Editor-Adjust.dc.html",
+  "iPad-Editor-Filters.dc.html",
+  "iPad-Editor-Text.dc.html",
+  "iPad-Editor-Captions.dc.html",
+  "iPad-Editor-CaptionWords.dc.html",
+  "iPad-Editor-Sound.dc.html",
+  "iPad-Editor-Dubbing.dc.html",
+  "iPad-Editor-TrimCut.dc.html",
+  "iPad-Editor-Export.dc.html",
+  "iPad-Editor-MenuBar.dc.html",
+  "iPad-Editor-Portrait.dc.html",
+  "iPad-Editor-Portrait-Clip.dc.html",
+  "iPad-Editor-Compact.dc.html",
+  "iPad-Home-Landscape.dc.html",
+  "iPad-Home-Portrait.dc.html",
+  "iPad-Home-Drop.dc.html",
+  "iPad-AllTools.dc.html",
+  "iPad-Projects.dc.html",
+  "iPad-Settings.dc.html",
+  "iPad-Help.dc.html",
+  "iPad-IdeaSheet.dc.html",
+  "iPad-Welcome.dc.html",
+  "iPad-QuickEdit-Setup.dc.html",
+  "iPad-SpokenLanguage.dc.html",
+  "iPad-Paywall.dc.html",
+  "iPadToday-01-Onboarding-Welcome.dc.html",
+  "iPadToday-02-Onboarding-Quiz.dc.html",
+  "iPadToday-03-Home-Portrait.dc.html",
+  "iPadToday-04-Home-Landscape.dc.html",
+  "iPadToday-05-Language-Landscape.dc.html",
+  "iPadToday-06-Editor-Portrait.dc.html",
+  "iPadToday-07-Editor-Landscape.dc.html",
+  "iPhone-01-Home-Top.dc.html",
+  "iPhone-02-Home-Ideas-ShortsPosts.dc.html",
+  "iPhone-03-Home-Ideas-HeaderHidden.dc.html",
+  "iPhone-04-Home-Ideas-Stories.dc.html",
+  "iPhone-05-Home-Ideas-VideoEdits.dc.html",
+  "iPhone-06-Home-PullDownSearch.dc.html",
+  "iPhone-07-Home-Search-Results.dc.html",
+  "iPhone-21-Home-IdeaPill-Sheet.dc.html",
+  "iPhone-22-Home-IdeaPill-Keyboard.dc.html",
+  "iPhone-23-Home-IdeaCard-Sheet-ProEdit.dc.html",
+  "iPhone-24-Home-IdeaCard-Sheet-SellCar.dc.html",
+  "iPhone-08-Projects-Drawer.dc.html",
+  "iPhone-09-Projects-ProjectMenu.dc.html",
+  "iPhone-10-Projects-ProjectMenu-SocialPost.dc.html",
+  "iPhone-11-Projects-Rename-Dialog.dc.html",
+  "iPhone-12-AiJobs-Empty.dc.html",
+  "iPhone-86-Projects-Drawer-WithNewProject.dc.html",
+  "iPhone-102-Projects-Menu-NewProject.dc.html",
+  "iPhone-13-Settings-Sheet.dc.html",
+  "iPhone-14-Settings-Language.dc.html",
+  "iPhone-15-Settings-AiDataSharing.dc.html",
+  "iPhone-16-Subscription-AdaptyFlow-Intro.dc.html",
+  "iPhone-17-Subscription-AdaptyFlow-Quiz.dc.html",
+  "iPhone-18-Subscription-Paywall.dc.html",
+  "iPhone-19-Subscription-AllPlans.dc.html",
+  "iPhone-20-Help-IdeaChat-FromSettings.dc.html",
+  "iPhone-53-NewProject-SpokenLanguage.dc.html",
+  "iPhone-26-Picker-ChooseVideo-CameraRoll.dc.html",
+  "iPhone-27-Picker-ChooseVideo-AiContent.dc.html",
+  "iPhone-28-Picker-SystemPhotos.dc.html",
+  "iPhone-31-Picker-VideoPreview-UseThis.dc.html",
+  "iPhone-41-AllTools-Top.dc.html",
+  "iPhone-42-AllTools-Scrolled.dc.html",
+  "iPhone-25-Tool-Shorts-Step1-Video.dc.html",
+  "iPhone-29-Tool-Shorts-Step2-Settings.dc.html",
+  "iPhone-30-Tool-Shorts-Step2-CaptionsPanel.dc.html",
+  "iPhone-32-Tool-Captions-PickLook.dc.html",
+  "iPhone-33-Tool-QuickEdit-Step1-Video.dc.html",
+  "iPhone-34-Tool-QuickEdit-Step2-Settings.dc.html",
+  "iPhone-35-Tool-QuickEdit-Step2-TrimPanel.dc.html",
+  "iPhone-36-Tool-Trim-MultiPicker.dc.html",
+  "iPhone-37-Tool-Trim-Main.dc.html",
+  "iPhone-38-Tool-Trim-Playing.dc.html",
+  "iPhone-39-Tool-Trim-CutMarked.dc.html",
+  "iPhone-40-Tool-Trim-DiscardSheet.dc.html",
+  "iPhone-43-Tool-AutoZoom-Intro.dc.html",
+  "iPhone-44-Tool-Teleprompter-MicAlert.dc.html",
+  "iPhone-45-Tool-Teleprompter-NoCamera.dc.html",
+  "iPhone-46-Tool-Teleprompter-WritingAssistant.dc.html",
+  "iPhone-47-Tool-Teleprompter-Properties.dc.html",
+  "iPhone-48-Tool-Voiceover-Setup.dc.html",
+  "iPhone-49-Tool-Voiceover-VoicePanel.dc.html",
+  "iPhone-50-Tool-AddMusic-Intro.dc.html",
+  "iPhone-51-Tool-Dubbing-Intro.dc.html",
+  "iPhone-52-Tool-RemoveNoise-Intro.dc.html",
+  "iPhone-54-Editor-Main-Playing.dc.html",
+  "iPhone-55-Editor-Main-Paused.dc.html",
+  "iPhone-56-Editor-Timeline-NearStart.dc.html",
+  "iPhone-57-Editor-ClipSelected.dc.html",
+  "iPhone-58-Editor-ClipSelected-ToolbarEnd.dc.html",
+  "iPhone-59-Editor-ClipSelected-ToolbarMiddle.dc.html",
+  "iPhone-60-Editor-Clip-Adjust-AdjustTab.dc.html",
+  "iPhone-61-Editor-Clip-Adjust-WhiteBalance.dc.html",
+  "iPhone-62-Editor-Clip-Adjust-HSL.dc.html",
+  "iPhone-63-Editor-Clip-Adjust-Style.dc.html",
+  "iPhone-64-Editor-Clip-Ratio.dc.html",
+  "iPhone-65-Editor-Clip-Volume.dc.html",
+  "iPhone-66-Editor-Clip-Speed.dc.html",
+  "iPhone-67-Editor-Clip-Dub-Screen.dc.html",
+  "iPhone-68-Editor-Clip-ZoomMode.dc.html",
+  "iPhone-69-Editor-Clip-Zoom-EditSheet.dc.html",
+  "iPhone-70-Editor-Clip-Filters.dc.html",
+  "iPhone-71-Editor-Clip-Fit-Toggled.dc.html",
+  "iPhone-72-Editor-UndoRedo-BothEnabled.dc.html",
+  "iPhone-73-Editor-Toast-NoSpeech.dc.html",
+  "iPhone-74-Editor-Toolbar-End.dc.html",
+  "iPhone-75-Editor-AddMenu.dc.html",
+  "iPhone-76-Editor-AddText-Empty.dc.html",
+  "iPhone-77-Editor-AddText-Typing.dc.html",
+  "iPhone-78-Editor-AddText-StyleTab.dc.html",
+  "iPhone-79-Editor-AddText-FontTab.dc.html",
+  "iPhone-80-Editor-AddText-ColourTab.dc.html",
+  "iPhone-81-Editor-AddText-HighlightTab.dc.html",
+  "iPhone-82-Editor-Text-AddedSelected.dc.html",
+  "iPhone-83-Editor-Sound-Effects.dc.html",
+  "iPhone-84-Editor-Sound-AiMusic.dc.html",
+  "iPhone-85-Editor-Sound-Voiceover.dc.html",
+  "iPhone-87-Editor-Sound-EffectSelected.dc.html",
+  "iPhone-88-Editor-Timeline-SoundAdded.dc.html",
+  "iPhone-89-Editor-EditPanel-Max.dc.html",
+  "iPhone-90-Editor-EditPanel-Min.dc.html",
+  "iPhone-91-Editor-Timeline-FourLanes-TextSelected.dc.html",
+  "iPhone-92-Editor-Main-FourLanes-DefaultHeight.dc.html",
+  "iPhone-93-Editor-AutoZoom-Mode-VisionError.dc.html",
+  "iPhone-94-Editor-AiTrimCut-NothingToTrim.dc.html",
+  "iPhone-95-Editor-Censor-ToggledOn.dc.html",
+  "iPhone-96-Editor-Denoise-AiConsentSheet.dc.html",
+  "iPhone-97-Editor-Captions-LanguageSheet.dc.html",
+  "iPhone-98-Editor-Canvas-Sheet.dc.html",
+  "iPhone-99-Editor-Canvas-16x9Preview.dc.html",
+  "iPhone-103-Editor-Add-StickerSheet.dc.html",
+  "iPhone-104-Editor-Sticker-Selected.dc.html",
+  "iPhone-105-Editor-Sticker-EditSheet.dc.html",
+  "iPhone-106-Editor-PanelHandle-Tooltip.dc.html",
+  "iPhone-107-Editor-AddMedia-AiContent.dc.html",
+  "iPhone-108-Editor-AddMedia-CameraRoll.dc.html",
+  "iPhone-109-Editor-AddMedia-Stickers.dc.html",
+  "iPhone-110-Editor-AddMedia-Stock.dc.html",
+  "iPhone-111-Editor-PreviewExpanded-Button.dc.html",
+  "iPhone-112-Editor-Exit-UnsavedChanges.dc.html",
+  "iPhone-100-Export-Screen-Top.dc.html",
+  "iPhone-101-Export-Screen-Scrolled.dc.html"
+ ],
+ "notes": {
+  "ipad-s0": {
+   "x": 0,
+   "y": 0,
+   "text": "Yerleşim kuralları",
+   "kind": "title1",
+   "maxW": 5080,
+   "page": "ipad"
+  },
+  "ipad-s0-note": {
+   "x": 0,
+   "y": 140,
+   "text": "iPad'de editör ekranın genişliğine göre üç düzenden birine geçer; cihaz ya da yön değil pencere genişliği karar verir. Bugünkü uygulama iPad'de iPhone penceresinde açılıyor (bkz. “iPad · bugün”); bu sayfadaki her ekran o sorunun karşılığı.",
+   "w": 900,
+   "page": "ipad",
+   "fill": "blue",
+   "size": "l"
+  },
+  "ipad-s1": {
+   "x": 0,
+   "y": 1574,
+   "text": "Editör · yatay",
+   "kind": "title1",
+   "maxW": 5080,
+   "page": "ipad"
+  },
+  "ipad-s1-note": {
+   "x": 0,
+   "y": 1714,
+   "text": "1) Soldaki araç çubuğu iPhone'daki “+” menüsü ile alt araç satırının hepsini tek sütunda tutar: her araç tek dokunuş. Yeşil nokta = uygulanmış. 2) Sağdaki inspector iPhone'daki alt sayfaların (Adjust, Ratio, Volume, Speed, Filters, Zoom…) yerini alır; açıkken önizleme ve zaman çizelgesi yarıya inmez. 3) Zaman çizelgesi her satırı aynı anda gösterir (video, altyazı, metin, ses, seslendirme/dublaj); seçili klibin araçları üstteki çubukta (Böl ⌘B, Çoğalt ⌘D, Sil ⌫). 4) AI araçları (Trim/Cut, Dublaj) sonucu zaman çizelgesinde gösterir: kesilecek yerler kırmızı, dublaj kendi satırında. 5) Dışa aktarma bir form sayfası; menü çubuğu her komutu kısayoluyla listeler.",
+   "w": 1210,
+   "page": "ipad",
+   "fill": "blue",
+   "size": "l"
+  },
+  "ipad-s2": {
+   "x": 0,
+   "y": 5336,
+   "text": "Editör · dikey ve dar pencereler",
+   "kind": "title1",
+   "maxW": 5080,
+   "page": "ipad"
+  },
+  "ipad-s2-note": {
+   "x": 0,
+   "y": 5476,
+   "text": "Dikeyde (700–1023 pt) inspector önizlemenin üstünde yüzer, zaman çizelgesi bütün kalır. 700 pt altındaki pencerelerde (Split View ½ ve ⅓, Slide Over) iPhone düzeni aynen geri gelir; yeni bir üçüncü tasarım yok.",
+   "w": 1210,
+   "page": "ipad",
+   "fill": "blue",
+   "size": "l"
+  },
+  "ipad-s3": {
+   "x": 0,
+   "y": 7286,
+   "text": "Ana ekran ve gezinme",
+   "kind": "title1",
+   "maxW": 5080,
+   "page": "ipad"
+  },
+  "ipad-s3-note": {
+   "x": 0,
+   "y": 7426,
+   "text": "Projeler çekmecesi ve başlıktaki menü/profil düğmeleri kenar çubuğunda birleşir (≥ 1024 pt'de hep açık, dikeyde düğmeyle açılır). Fikir ızgarası 3–4 sütun; araç destesi altı araç + Tüm araçlar. Photos ya da Files'tan sürüklenen video ana ekrana bırakılınca editörde açılır. Ayarlar hesap satırından açılan popover, Yardım sağda yan panel, video fikri iki bölmeli form sayfası. Yeni metinler (sürükle-bırak, kenar çubuğu satırları) i18n'e eklenecek.",
+   "w": 1210,
+   "page": "ipad",
+   "fill": "blue",
+   "size": "l"
+  },
+  "ipad-s4": {
+   "x": 0,
+   "y": 10390,
+   "text": "Akışlar",
+   "kind": "title1",
+   "maxW": 5080,
+   "page": "ipad"
+  },
+  "ipad-s4-note": {
+   "x": 0,
+   "y": 10530,
+   "text": "Karşılama videosu kendi renginde ortalanır, düğme her zaman ekranda. Araç kurulumları (Quick Edit, Shorts) Video → Ayarlar → Oluştur adımlarını tek iki bölmeli sayfada gösterir. Dil seçimi bir form sayfası: Create yatayda da hep görünür (bugün ekranın dışında kalıyor). Adapty akışları telefon genişliğinde bir sayfada açılır; iPad düzeni Adapty builder'da ayrıca kurulabilir.",
+   "w": 1210,
+   "page": "ipad",
+   "fill": "blue",
+   "size": "l"
+  },
+  "today-s0": {
+   "x": 0,
+   "y": 0,
+   "text": "iPad · bugün — iPhone uygulaması uyumluluk penceresinde",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "ipad-today"
+  },
+  "today-s0-note": {
+   "x": 0,
+   "y": 140,
+   "text": "Build 24, iPad Pro 11 (M5), iPadOS 27.2 simülatörü. Uygulama yalnız iPhone için derleniyor (UIDeviceFamily = 1), iPad onu telefon boyutlu bir pencerede açıyor. Sarı notlar her ekranda neyin kırıldığını söylüyor.",
+   "w": 1210,
+   "page": "ipad-today",
+   "fill": "blue",
+   "size": "l"
+  },
+  "today-01-Onboarding-Welcome": {
+   "x": 0,
+   "y": 1670,
+   "text": "The iPhone app runs in a phone-sized window; the welcome video is cropped at the sides (headline cut off).",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "today-02-Onboarding-Quiz": {
+   "x": 914,
+   "y": 1670,
+   "text": "Two thirds of the screen is wallpaper; the Adapty flow is laid out for a phone.",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "today-03-Home-Portrait": {
+   "x": 1828,
+   "y": 1670,
+   "text": "The phone window holds the whole app; the idea grid shows two columns at phone size.",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "today-04-Home-Landscape": {
+   "x": 2742,
+   "y": 1294,
+   "text": "The phone window stays portrait and runs off the bottom of the screen; the iPadOS window controls sit on top of the menu button.",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "today-05-Language-Landscape": {
+   "x": 4032,
+   "y": 1294,
+   "text": "The bottom of the phone window is below the screen edge in landscape, so the sheet's button is out of reach.",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "today-06-Editor-Portrait": {
+   "x": 0,
+   "y": 3300,
+   "text": "The whole editor is phone-sized: a 9:16 preview about 170 pt wide, one timeline row, and the tool row cut at the right edge. The window controls cover the back button.",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "today-07-Editor-Landscape": {
+   "x": 914,
+   "y": 2924,
+   "text": "Landscape keeps the phone layout in a portrait window: the preview shrinks to a stamp about 55 pt wide while an almost empty timeline fills the window, and two thirds of the screen stay wallpaper.",
+   "w": 640,
+   "page": "ipad-today",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Home": {
+   "x": 0,
+   "y": 0,
+   "text": "Ana ekran",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-Home-note": {
+   "x": 0,
+   "y": 140,
+   "text": "Uygulamanın bugünkü iPhone hâli (iOS simülatörü, prod'a giriş yapmamış kullanıcı). Sarı notlar ekranı yakalayan oturumun gözlemleri.",
+   "w": 1000,
+   "page": "iphone",
+   "fill": "blue",
+   "size": "l"
+  },
+  "iphone-02-Home-Ideas-ShortsPosts": {
+   "x": 462,
+   "y": 1324,
+   "text": "Header still visible here; tab row pinned at y≈133pt directly below it",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-04-Home-Ideas-Stories": {
+   "x": 1386,
+   "y": 1324,
+   "text": "'Quick recap' and 'Captioned story' cards show only a dark gradient, no preview video/thumbnail, and no duration badge",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-05-Home-Ideas-VideoEdits": {
+   "x": 1848,
+   "y": 1324,
+   "text": "4 of 5 Video edits cards have no preview media (flat colour gradient only); 'Tighten a long take' shows 12:48 and 'Narrate your walk' 2:26 badges without media",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-06-Home-PullDownSearch": {
+   "x": 2310,
+   "y": 1324,
+   "text": "Ideas tab stays on 'Video edits' from earlier",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-21-Home-IdeaPill-Sheet": {
+   "x": 3234,
+   "y": 1324,
+   "text": "Identical to frame 20",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-22-Home-IdeaPill-Keyboard": {
+   "x": 3696,
+   "y": 1324,
+   "text": "Last suggestion chip is clipped by a fade under the input",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-24-Home-IdeaCard-Sheet-SellCar": {
+   "x": 0,
+   "y": 2618,
+   "text": "Example preview box is shorter than in frame 23 (sheet height follows content)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Projects": {
+   "x": 0,
+   "y": 3188,
+   "text": "Projeler çekmecesi",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-08-Projects-Drawer": {
+   "x": 0,
+   "y": 4292,
+   "text": "An older project 'onboarding welcome' (0:36, Sunday) already existed, so the empty drawer state could not be shown without deleting it. Home still shows the 'Start a new project' first-run card although a project exists",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-09-Projects-ProjectMenu": {
+   "x": 462,
+   "y": 4292,
+   "text": "Sheet covers full width over the 300pt drawer; drawer dimmed behind",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-11-Projects-Rename-Dialog": {
+   "x": 1386,
+   "y": 4292,
+   "text": "Keyboard here renders in LIGHT appearance while the Home search keyboard is dark",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-12-AiJobs-Empty": {
+   "x": 1848,
+   "y": 4292,
+   "text": "Very sparse empty state: one grey line, no illustration or call to action",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-86-Projects-Drawer-WithNewProject": {
+   "x": 2310,
+   "y": 4292,
+   "text": "Reached after a Metro full reload sent the app back to Home (another process reloaded the shared bundler)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-102-Projects-Menu-NewProject": {
+   "x": 2772,
+   "y": 4292,
+   "text": "Reached after the export crash relaunch; the project survived with its saved state",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Settings": {
+   "x": 0,
+   "y": 4862,
+   "text": "Ayarlar ve abonelik",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-13-Settings-Sheet": {
+   "x": 0,
+   "y": 5966,
+   "text": "Anonymous Free plan with 0 credits. A dev-only yellow LogBox warning toast had to be dismissed first. Version reads 'Voio 1.0.0 (22)'",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-14-Settings-Language": {
+   "x": 462,
+   "y": 5966,
+   "text": "Selected row uses green-tinted fill + check; the stacked sheet leaves the Settings sheet visible above it",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-15-Settings-AiDataSharing": {
+   "x": 924,
+   "y": 5966,
+   "text": "Same layout as the AI consent sheet a tool shows",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-16-Subscription-AdaptyFlow-Intro": {
+   "x": 1386,
+   "y": 5966,
+   "text": "Subscription row opens an onboarding-style quiz intro, not a plan list; not advanced (the quiz answer may re-seed the Home tool deck)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-17-Subscription-AdaptyFlow-Quiz": {
+   "x": 1848,
+   "y": 5966,
+   "text": "Progress bar runs underneath the ✕ close button (overlap at top-right)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-18-Subscription-Paywall": {
+   "x": 2310,
+   "y": 5966,
+   "text": "Placeholder flow: price reads '$0.00 / month, billed annually as $0.00'; previous page carries a foreign 'FLASH' brand and invented stats; TWO close ✕ buttons (top-left and top-right)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-19-Subscription-AllPlans": {
+   "x": 2772,
+   "y": 5966,
+   "text": "A faint second ✕ overlaps the title's first letter at top-left; all prices '$0.00 / mo'; template features voio does not have (AI scripts, templates). No Restore/Terms/Privacy",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Help": {
+   "x": 0,
+   "y": 6536,
+   "text": "Yardım · fikir sohbeti",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-20-Help-IdeaChat-FromSettings": {
+   "x": 0,
+   "y": 7640,
+   "text": "Settings' Help row opens the same idea-routing chat as Home's pill; large empty band between subtitle and chips",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-NewProject": {
+   "x": 0,
+   "y": 8210,
+   "text": "Yeni proje",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-53-NewProject-SpokenLanguage": {
+   "x": 0,
+   "y": 9314,
+   "text": "Narrow centred Create button (not full width)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Picker": {
+   "x": 0,
+   "y": 9884,
+   "text": "Video seçici",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-26-Picker-ChooseVideo-CameraRoll": {
+   "x": 0,
+   "y": 10988,
+   "text": "Photo access is LIMITED on this simulator: only one previously-allowed video shows, plus a dashed '+' tile to allow more. No speech-permission prompt appeared (already decided earlier)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-27-Picker-ChooseVideo-AiContent": {
+   "x": 462,
+   "y": 10988,
+   "text": "Generate button disabled while prompt empty",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-28-Picker-SystemPhotos": {
+   "x": 924,
+   "y": 10988,
+   "text": "System picker renders LIGHT over the dark app. Test clips: 0:12 landscape, 0:29 portrait talking-head (×3, first frame is dark so thumbnails look black), 0:11 small clip",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-31-Picker-VideoPreview-UseThis": {
+   "x": 1386,
+   "y": 10988,
+   "text": "Preview is letterboxed in black (not the app's #202020 ground); the ✕ is small (≈20pt glyph) with no backing",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-AllTools": {
+   "x": 0,
+   "y": 11558,
+   "text": "Tüm araçlar",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-41-AllTools-Top": {
+   "x": 0,
+   "y": 12662,
+   "text": "Only Dubbing carries a 'Credits' badge",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Tools": {
+   "x": 0,
+   "y": 13232,
+   "text": "Araçlar · giriş ve kurulum",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-25-Tool-Shorts-Step1-Video": {
+   "x": 0,
+   "y": 14336,
+   "text": "Large empty area between the drop-zone and the CTA",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-30-Tool-Shorts-Step2-CaptionsPanel": {
+   "x": 924,
+   "y": 14336,
+   "text": "Look row is clipped at the right edge (horizontal scroll)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-32-Tool-Captions-PickLook": {
+   "x": 1386,
+   "y": 14336,
+   "text": "Preview caption 'with every' spills outside the video frame onto the checkerboard (left edge)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-34-Tool-QuickEdit-Step2-Settings": {
+   "x": 2310,
+   "y": 14336,
+   "text": "Dubbing tile carries a stray green dot at its top-left while 'Off'; the demo caption sits on top of the clip's own burned-in caption",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-36-Tool-Trim-MultiPicker": {
+   "x": 3234,
+   "y": 14336,
+   "text": "No in-app intro/step screen before the picker (unlike Shorts/Quick Edit)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-37-Tool-Trim-Main": {
+   "x": 3696,
+   "y": 14336,
+   "text": "Preview box is blank dark grey at 0:00 (the portrait clip's first frames are dark). Test clips have NO audio track, so 'Cut the pauses' says 'This video has no sound'",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-43-Tool-AutoZoom-Intro": {
+   "x": 924,
+   "y": 15630,
+   "text": "Back button is a square-ish rounded tile while other screens use round ✕ buttons",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-44-Tool-Teleprompter-MicAlert": {
+   "x": 1386,
+   "y": 15630,
+   "text": "Light iOS alert over the dark camera page",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-45-Tool-Teleprompter-NoCamera": {
+   "x": 1848,
+   "y": 15630,
+   "text": "Simulator has no camera, so no live preview and no script overlay are visible; Writing Assistant did not auto-present",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-46-Tool-Teleprompter-WritingAssistant": {
+   "x": 2310,
+   "y": 15630,
+   "text": "Gradient AI button and narrow centred Save differ from the full-width lime CTAs elsewhere",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-47-Tool-Teleprompter-Properties": {
+   "x": 2772,
+   "y": 15630,
+   "text": "Both a ✕ and a Close button; title nearly touches the ✕",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-48-Tool-Voiceover-Setup": {
+   "x": 3234,
+   "y": 15630,
+   "text": "Voiceover skips the tool-intro page and opens the picker directly. Preview shows the clip's dark first frame",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-49-Tool-Voiceover-VoicePanel": {
+   "x": 3696,
+   "y": 15630,
+   "text": "Voice row clipped at right edge (horizontal scroll)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-50-Tool-AddMusic-Intro": {
+   "x": 4158,
+   "y": 15630,
+   "text": "Example clip has no card frame (unlike Auto Zoom's rounded card); mute button sits beside the clip's own baked-in heading",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Editor": {
+   "x": 0,
+   "y": 17494,
+   "text": "Editör (Edit Studio)",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-Editor-note": {
+   "x": 0,
+   "y": 17634,
+   "text": "Editörün bütün yüzeyleri: ana görünüm, klip araç çubuğu, alt sayfalar (Adjust, Ratio, Volume, Speed, Zoom, Filters), metin, ses ve panel yüksekliği. Notlardaki sorunların iPad karşılığı “iPad · öneri” sayfasında. Altyazı görünümü, Auto Zoom ve Trim/Cut sonuçları simülatörde üretilemiyor (konuşma tanıma ve Vision çalışmıyor; çevrimiçi yol kredi harcar), o ekranlar hata/boş hâlleriyle yakalandı.",
+   "w": 1000,
+   "page": "iphone",
+   "fill": "blue",
+   "size": "l"
+  },
+  "iphone-54-Editor-Main-Playing": {
+   "x": 0,
+   "y": 18818,
+   "text": "Preview canvas is a ~190×340pt 9:16 box inside a black stage; Caption lane label scrolled off with the timeline while playing",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-55-Editor-Main-Paused": {
+   "x": 462,
+   "y": 18818,
+   "text": "Media lane is a filmstrip only (no audio waveform although the clip has speech); caption lane only exists near 0:00 as a 'No captions yet' stub — no on-device captions were produced",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-56-Editor-Timeline-NearStart": {
+   "x": 924,
+   "y": 18818,
+   "text": "Media lane head shows a white capsule control before the filmstrip; lane labels scroll away with the content (not sticky)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-57-Editor-ClipSelected": {
+   "x": 1386,
+   "y": 18818,
+   "text": "The white capsule at the lane head is the clip's left trim handle",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-58-Editor-ClipSelected-ToolbarEnd": {
+   "x": 1848,
+   "y": 18818,
+   "text": "Back pill stays pinned at left while the actions scroll under/behind it",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-60-Editor-Clip-Adjust-AdjustTab": {
+   "x": 2772,
+   "y": 18818,
+   "text": "Sheet hides the bottom half of the preview while adjusting, so the effect can't be judged on the full frame",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-61-Editor-Clip-Adjust-WhiteBalance": {
+   "x": 3234,
+   "y": 18818,
+   "text": "Sheet keeps its full height for two sliders (large empty area)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-62-Editor-Clip-Adjust-HSL": {
+   "x": 3696,
+   "y": 18818,
+   "text": "Footer changes to a narrow centred Done (Reset disappears), unlike the Adjust/WB tabs; HSL values read 0.5 while other tabs read 0",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-64-Editor-Clip-Ratio": {
+   "x": 0,
+   "y": 20112,
+   "text": "'1:1' chip shows as selected though the clip/canvas is 9:16; chip row clipped at the right edge",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-65-Editor-Clip-Volume": {
+   "x": 462,
+   "y": 20112,
+   "text": "Volume slider track is white/grey, not the lime used by Adjust sliders",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-66-Editor-Clip-Speed": {
+   "x": 924,
+   "y": 20112,
+   "text": "List-style sheet (different pattern from the slider sheets)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-67-Editor-Clip-Dub-Screen": {
+   "x": 1386,
+   "y": 20112,
+   "text": "Clip thumbnail in the card is blank (dark first frame)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-69-Editor-Clip-Zoom-EditSheet": {
+   "x": 2310,
+   "y": 20112,
+   "text": "Selected tiles are solid lime squares with a black rectangle glyph; level row clipped at right",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-70-Editor-Clip-Filters": {
+   "x": 2772,
+   "y": 20112,
+   "text": "Swatches render as flat colour blocks (built from the clip's dark first frame), so they don't preview the filter; no title or Done; long names truncated",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-71-Editor-Clip-Fit-Toggled": {
+   "x": 3234,
+   "y": 20112,
+   "text": "BUG-looking: the preview collapses to a ~34pt thumbnail in the canvas's top-left corner and the canvas loses its grey fill; the clip's left trim handle also vanished. Undone right after",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-72-Editor-UndoRedo-BothEnabled": {
+   "x": 3696,
+   "y": 20112,
+   "text": "Undo/redo are 38pt dark rounded squares centred in the top bar; disabled state is only a dimmer glyph",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-73-Editor-Toast-NoSpeech": {
+   "x": 4158,
+   "y": 20112,
+   "text": "Simulator's on-device speech recogniser returns nothing (known simulator limit), so captions could not be created; the toast covers the back/undo/Export controls",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-74-Editor-Toolbar-End": {
+   "x": 0,
+   "y": 21406,
+   "text": "The lime + button floats over the scrolling tools (tools pass under it)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-75-Editor-AddMenu": {
+   "x": 462,
+   "y": 21406,
+   "text": "iOS action-sheet pattern (inset card + separate Cancel), unlike the other bottom sheets",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-76-Editor-AddText-Empty": {
+   "x": 924,
+   "y": 21406,
+   "text": "Preview box is 16:9-ish black, not the project's 9:16 canvas",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-77-Editor-AddText-Typing": {
+   "x": 1386,
+   "y": 21406,
+   "text": "Keyboard appears LIGHT over the dark page; Apply is hidden under the keyboard while typing",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-78-Editor-AddText-StyleTab": {
+   "x": 1848,
+   "y": 21406,
+   "text": "Return accepted the keyboard's suggestion and dropped the last word ('that work' → 'that')",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-79-Editor-AddText-FontTab": {
+   "x": 2310,
+   "y": 21406,
+   "text": "Weight row clipped at right; content below Weight is hidden behind the Apply footer",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-81-Editor-AddText-HighlightTab": {
+   "x": 3234,
+   "y": 21406,
+   "text": "Text preview has a black background, so a black box (or black text) can't be seen while choosing it",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-82-Editor-Text-AddedSelected": {
+   "x": 3696,
+   "y": 21406,
+   "text": "Canvas shows no selection chrome for the selected text; the panel is now 3 lanes tall and the Text lane sits under the media lane",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-83-Editor-Sound-Effects": {
+   "x": 4158,
+   "y": 21406,
+   "text": "Long names truncated ('Whoosh Transi…', 'Notification Di…')",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-84-Editor-Sound-AiMusic": {
+   "x": 0,
+   "y": 22700,
+   "text": "Page title changes per tab (Sound effects / Describe your music)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-88-Editor-Timeline-SoundAdded": {
+   "x": 1386,
+   "y": 22700,
+   "text": "A '00:19' duration pill floats over the media filmstrip at the playhead; lane labels are off-screen at this scroll position",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-89-Editor-EditPanel-Max": {
+   "x": 1848,
+   "y": 22700,
+   "text": "Extra height only adds empty lane space here (3 lanes don't fill it)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-90-Editor-EditPanel-Min": {
+   "x": 2310,
+   "y": 22700,
+   "text": "In this state the 9:16 ratio pill disappears and the fullscreen button turns into a 'collapse' icon; the bottom toolbar (incl. +) is not reachable",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-91-Editor-Timeline-FourLanes-TextSelected": {
+   "x": 2772,
+   "y": 22700,
+   "text": "The first text ('3 tricks that') was lost when a Metro full reload restarted the app — unsaved edits don't survive a JS reload. Text item labels truncate to 'Pro t…' at this zoom",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-92-Editor-Main-FourLanes-DefaultHeight": {
+   "x": 3234,
+   "y": 22700,
+   "text": "At the default height only ~3.5 lanes fit; the Text lane is half hidden behind the bottom toolbar",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-93-Editor-AutoZoom-Mode-VisionError": {
+   "x": 3696,
+   "y": 22700,
+   "text": "Tapping the tool STARTS detection immediately (no confirm step). It failed in on-device Vision (known simulator limit); no consent sheet appeared, so nothing was sent to a server. Toast covers the top bar",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-94-Editor-AiTrimCut-NothingToTrim": {
+   "x": 4158,
+   "y": 22700,
+   "text": "Scan starts automatically on open (on-device; no consent prompt, so nothing sent). Result is misleading here: the simulator's recogniser hears nothing, so it reports 'already well paced'. Preview box is blank (dark first frame)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-95-Editor-Censor-ToggledOn": {
+   "x": 0,
+   "y": 23994,
+   "text": "State is only shown by the transient toast — no dot or highlight on the Censor icon afterwards; a second tap showed the same 'is on' toast again (no visible way to tell or turn it off from the toolbar)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-96-Editor-Denoise-AiConsentSheet": {
+   "x": 462,
+   "y": 23994,
+   "text": "Same 5-row content as Settings → AI data sharing but a different title; list scrolls under the buttons",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-97-Editor-Captions-LanguageSheet": {
+   "x": 924,
+   "y": 23994,
+   "text": "Captions can't be produced in the simulator (on-device recogniser hears nothing, frame 73), so the caption look/style panels behind this sheet were unreachable",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-98-Editor-Canvas-Sheet": {
+   "x": 1386,
+   "y": 23994,
+   "text": "Ratio row clipped at right; the Fit tiles use a lime highlight with low-contrast labels ('Auto' dark on lime)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-99-Editor-Canvas-16x9Preview": {
+   "x": 1848,
+   "y": 23994,
+   "text": "Live preview while choosing; Cancel restores 9:16. The 'Pro tips' title overflows the narrow clip at 16:9",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-103-Editor-Add-StickerSheet": {
+   "x": 2310,
+   "y": 23994,
+   "text": "Sheet ≈424pt tall; nothing selected so Add is a no-op until an emoji is picked",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-104-Editor-Sticker-Selected": {
+   "x": 2772,
+   "y": 23994,
+   "text": "Added at the playhead (00:18.90) with a 2 s default, so it stretched the project from 19.23 to 20.90 s. Lane labels are off-screen at this scroll (not sticky)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-106-Editor-PanelHandle-Tooltip": {
+   "x": 3696,
+   "y": 23994,
+   "text": "Only hint that the preview/timeline split is draggable",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-107-Editor-AddMedia-AiContent": {
+   "x": 4158,
+   "y": 23994,
+   "text": "Nothing generated. Composer is docked to the bottom, not keyboard-aware until focused",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-108-Editor-AddMedia-CameraRoll": {
+   "x": 0,
+   "y": 25288,
+   "text": "Not a full photo grid: '+' hands off to the system picker",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-109-Editor-AddMedia-Stickers": {
+   "x": 462,
+   "y": 25288,
+   "text": "Layout quirk as rendered: an empty ≈270pt gap between the chips and the grid (stable after 6 s), and the 3×100pt grid leaves ≈46pt unused on the right. These are overlay stickers, separate from the + → Sticker emoji sheet",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-110-Editor-AddMedia-Stock": {
+   "x": 924,
+   "y": 25288,
+   "text": "Same ≈270pt empty gap above the grid and unused right margin as the Stickers tab",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-111-Editor-PreviewExpanded-Button": {
+   "x": 1386,
+   "y": 25288,
+   "text": "Same state as dragging the handle to the bottom (frame 90). A purple sticker-lane bar peeks at the bottom edge",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-112-Editor-Exit-UnsavedChanges": {
+   "x": 1848,
+   "y": 25288,
+   "text": "Edits are not auto-saved; a Metro reload or crash loses everything since the last Save (seen twice in this session)",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-Export": {
+   "x": 0,
+   "y": 25858,
+   "text": "Dışa aktarma",
+   "kind": "title1",
+   "maxW": 4560,
+   "page": "iphone"
+  },
+  "iphone-Export-note": {
+   "x": 0,
+   "y": 25998,
+   "text": "Export Video simülatörde overlay'li projede uygulamayı kapatıyor: bilinen simülatör sorunu (CA IOSurface), cihazda yok. Sonuç ekranları bu yüzden yok.",
+   "w": 1000,
+   "page": "iphone",
+   "fill": "blue",
+   "size": "l"
+  },
+  "iphone-100-Export-Screen-Top": {
+   "x": 0,
+   "y": 27182,
+   "text": "Preview frame stays empty (no thumbnail of the edit) in the simulator",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  },
+  "iphone-101-Export-Screen-Scrolled": {
+   "x": 462,
+   "y": 27182,
+   "text": "All options are segmented lime/dark pills; page is one long scroll of cards. Tapping Export Video crashed the app at once in the simulator (EXC_BREAKPOINT in QuartzCore IOSurfaceCreate, the known simulator overlay-export trap), so the progress and result screens were not captured",
+   "w": 402,
+   "page": "iphone",
+   "fill": "yellow",
+   "size": "l"
+  }
+ },
+ "designSystems": []
+}

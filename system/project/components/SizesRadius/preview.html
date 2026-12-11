@@ -1,0 +1,52 @@
+<!-- @dsCard group="Foundations" height=700 subtitle="Radii, spacing, iPad panel widths" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>SizesRadius — preview</title>
+<style>
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-Regular.ttf");font-weight:400;font-display:block}
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-Medium.ttf");font-weight:500;font-display:block}
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-SemiBold.ttf");font-weight:600;font-display:block}
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-Bold.ttf");font-weight:700;font-display:block}
+
+*{box-sizing:border-box}
+body{margin:0;background:#000000;color:#FFFFFF;font-family:'Poppins',-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;padding:0;margin:0;text-align:inherit}
+.card{width:960px;padding:40px 44px}
+.kicker{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B1F75D;font-weight:600;margin:0 0 8px}
+h1{font-size:32px;line-height:40px;font-weight:600;margin:0 0 8px}
+.sub{font-size:15px;line-height:23px;color:#90939E;margin:0 0 28px;max-width:780px}
+.panel{background:#202020;border:1px solid #2A2A2A;border-radius:18px;padding:22px;position:relative}
+.mono{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11.5px;color:#90939E}
+.cap{font-size:12px;color:#90939E;margin-top:10px}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:9px 10px;border-bottom:1px solid #2A2A2A;font-size:13px;vertical-align:top}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#90939E;font-weight:500}
+
+
+.lbl{font-size:11px;line-height:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#90939E}
+.h1{font-size:28px;line-height:36px;font-weight:600;color:#FFFFFF}
+.h2{font-size:20px;line-height:28px;font-weight:600;color:#FFFFFF}
+.h3{font-size:16px;line-height:24px;font-weight:600;color:#D8DBE5}
+.b{font-size:13px;line-height:19px;font-weight:400;color:#90939E}
+.btn-g{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 18px;border-radius:100px;background:#B1F75D;color:#1C1C1C;font-weight:600;font-size:15px;white-space:nowrap;box-sizing:border-box}
+.btn-s{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:100px;background:#2A2A2A;color:#FFFFFF;font-weight:500;font-size:14px;white-space:nowrap;box-sizing:border-box}
+.chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 13px;border-radius:100px;background:#2A2A2A;border:1px solid #333333;font-size:12.5px;font-weight:500;color:#D8DBE5;white-space:nowrap;box-sizing:border-box}
+.chip.on{background:#B1F75D1A;border-color:#B1F75D;color:#B1F75D}
+.seg{display:flex;padding:3px;gap:3px;border-radius:12px;background:#000000;border:1px solid #2A2A2A}
+.seg>span{flex:1;display:flex;align-items:center;justify-content:center;height:30px;border-radius:9px;font-size:12.5px;font-weight:500;color:#90939E;white-space:nowrap}
+.seg>span.on{background:#2A2A2A;color:#FFFFFF}
+.row{display:flex;align-items:center;gap:12px}
+.sep{height:1px;background:#2A2A2A}
+.kbd{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:5px;background:#383838;color:#D8DBE5;font-size:11px;font-weight:500;box-sizing:border-box}
+.tip{position:absolute;padding:6px 10px;border-radius:8px;background:#F2F2F2;color:#1C1C1C;font-size:12px;font-weight:500;white-space:nowrap;box-shadow:0 6px 20px #0006}
+.scrim{position:absolute;inset:0;background:#000000A6}
+
+</style>
+</head>
+<body>
+<div class="card"><p class="kicker">Foundations</p><h1>Sizes and radius</h1><p class="sub">iPhone'daki yarıçaplar aynen kalır. iPad'e özgü ölçüler: kenar çubuğu, araç çubuğu, inspector ve pencere düğmeleri için bırakılan alan.</p><div style="display: flex; gap: 12px"><div style="width: 136px"><div style="height: 70px; border-radius: 100px; border: 2px solid #B1F75D; background: #B1F75D1A"></div><div style="font-size: 13px; font-weight: 500; margin-top: 8px">Pill · 100</div><div class="cap" style="margin-top: 2px">buttons, chips</div></div><div style="width: 136px"><div style="height: 70px; border-radius: 20px; border: 2px solid #B1F75D; background: #B1F75D1A"></div><div style="font-size: 13px; font-weight: 500; margin-top: 8px">Sheet · 20–24</div><div class="cap" style="margin-top: 2px">form sheets, popovers</div></div><div style="width: 136px"><div style="height: 70px; border-radius: 16px; border: 2px solid #B1F75D; background: #B1F75D1A"></div><div style="font-size: 13px; font-weight: 500; margin-top: 8px">Card · 16</div><div class="cap" style="margin-top: 2px">cards, tool tiles</div></div><div style="width: 136px"><div style="height: 70px; border-radius: 13px; border: 2px solid #B1F75D; background: #B1F75D1A"></div><div style="font-size: 13px; font-weight: 500; margin-top: 8px">Tile · 13</div><div class="cap" style="margin-top: 2px">rail items, grid buttons</div></div><div style="width: 136px"><div style="height: 70px; border-radius: 11px; border: 2px solid #B1F75D; background: #B1F75D1A"></div><div style="font-size: 13px; font-weight: 500; margin-top: 8px">Control · 11</div><div class="cap" style="margin-top: 2px">square buttons, fields</div></div><div style="width: 136px"><div style="height: 70px; border-radius: 8px; border: 2px solid #B1F75D; background: #B1F75D1A"></div><div style="font-size: 13px; font-weight: 500; margin-top: 8px">Clip · 8</div><div class="cap" style="margin-top: 2px">timeline clips</div></div></div><div class="panel" style="margin-top: 22px"><table><tr><td style="width: 200px">Gutter</td><td style="color: #D8DBE5">16 pt (iPhone) · 24 pt (iPad content)</td></tr><tr><td style="width: 200px">Touch target</td><td style="color: #D8DBE5">≥ 44 pt; rail items 68 × 50</td></tr><tr><td style="width: 200px">Top bar</td><td style="color: #D8DBE5">56 pt, starts at x 96 (window controls)</td></tr><tr><td style="width: 200px">Tool rail</td><td style="color: #D8DBE5">84 pt</td></tr><tr><td style="width: 200px">Inspector</td><td style="color: #D8DBE5">320 pt docked · floats at 700–1023 pt</td></tr><tr><td style="width: 200px">Sidebar</td><td style="color: #D8DBE5">280 pt</td></tr><tr><td style="width: 200px">Timeline rows</td><td style="color: #D8DBE5">video 62 · captions/text 30 · audio 40</td></tr></table></div></div>
+</body>
+</html>

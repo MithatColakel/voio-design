@@ -1,0 +1,317 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-11T09:00:00Z"
+ },
+ "title": "voio web: site tasarımları",
+ "launch": {
+  "view": "canvas",
+  "page": "harita"
+ },
+ "pages": [
+  {
+   "id": "harita",
+   "name": "Site haritası"
+  },
+  {
+   "id": "acik",
+   "name": "Herkese açık"
+  },
+  {
+   "id": "uygulama",
+   "name": "Uygulama"
+  },
+  {
+   "id": "studyo",
+   "name": "Stüdyo ve sohbet"
+  },
+  {
+   "id": "hesap",
+   "name": "Hesap, ödeme, MCP"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1840,
+   "h": 1080,
+   "title": "Site haritası",
+   "page": "harita",
+   "is_interactive": true
+  },
+  "Landing.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 4040,
+   "title": "Ana sayfa (girişsiz)",
+   "page": "acik",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "FlowPage.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2420,
+   "title": "Akış sayfası",
+   "page": "acik",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Pricing.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2480,
+   "title": "Fiyatlar",
+   "page": "acik",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "McpPage.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2180,
+   "title": "MCP sayfası",
+   "page": "acik",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "SignIn.dc.html": {
+   "x": 6080,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Giriş",
+   "page": "acik",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1680,
+   "title": "Ana sayfa (girişli)",
+   "page": "uygulama",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Flows.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1600,
+   "title": "Akışlar",
+   "page": "uygulama",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "RunInputs.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 1240,
+   "title": "Girdiler",
+   "page": "uygulama",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "RunProgress.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 800,
+   "title": "İlerleme ve seçim",
+   "page": "uygulama",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "RunResult.dc.html": {
+   "x": 6080,
+   "y": 0,
+   "w": 1440,
+   "h": 1180,
+   "title": "Sonuç",
+   "page": "uygulama",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "CreateVideo.dc.html": {
+   "x": 7600,
+   "y": 0,
+   "w": 1440,
+   "h": 1030,
+   "title": "Üret: video",
+   "page": "uygulama",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Assistant.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1030,
+   "title": "Asistan",
+   "page": "studyo",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Studio.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1140,
+   "title": "Stüdyo",
+   "page": "studyo",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Editor.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 940,
+   "title": "Editör ve sohbet",
+   "page": "studyo",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Billing.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1440,
+   "title": "Plan ve kredi",
+   "page": "hesap",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "NoCredits.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Kredi yetmedi",
+   "page": "hesap",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Connected.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 1560,
+   "title": "Bağlı uygulamalar",
+   "page": "hesap",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Consent.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 1060,
+   "title": "MCP izin sayfası",
+   "page": "hesap",
+   "is_interactive": true,
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Landing.dc.html",
+  "FlowPage.dc.html",
+  "Pricing.dc.html",
+  "McpPage.dc.html",
+  "SignIn.dc.html",
+  "Home.dc.html",
+  "Flows.dc.html",
+  "RunInputs.dc.html",
+  "RunProgress.dc.html",
+  "RunResult.dc.html",
+  "CreateVideo.dc.html",
+  "Assistant.dc.html",
+  "Studio.dc.html",
+  "Editor.dc.html",
+  "Billing.dc.html",
+  "NoCredits.dc.html",
+  "Connected.dc.html",
+  "Consent.dc.html"
+ ],
+ "notes": {
+  "t-acik": {
+   "x": 0,
+   "y": -300,
+   "text": "Herkese açık",
+   "kind": "title1",
+   "maxW": 7520,
+   "page": "acik"
+  },
+  "n-acik": {
+   "x": 7600,
+   "y": 0,
+   "w": 360,
+   "text": "Girişsiz sayfalar arama motorları için sunucuda çizilir. Kredi rakamları örnektir; dolar fiyatları senin kararın.",
+   "fill": "green",
+   "size": "m",
+   "page": "acik"
+  },
+  "t-uygulama": {
+   "x": 0,
+   "y": -300,
+   "text": "Uygulama",
+   "kind": "title1",
+   "maxW": 9040,
+   "page": "uygulama"
+  },
+  "n-uygulama": {
+   "x": 9120,
+   "y": 0,
+   "w": 360,
+   "text": "Akışlar panelde kurulur; web yalnızca çalıştırır. Bir akışın telefon sayfaları webde tek formun bölümleri olur.",
+   "fill": "green",
+   "size": "m",
+   "page": "uygulama"
+  },
+  "t-studyo": {
+   "x": 0,
+   "y": -300,
+   "text": "Stüdyo ve sohbet",
+   "kind": "title1",
+   "maxW": 4480,
+   "page": "studyo"
+  },
+  "n-studyo": {
+   "x": 4560,
+   "y": 0,
+   "w": 360,
+   "text": "Editör ve asistan aynı işlem kataloğunu kullanır (project-edits). Mesaj başı kredi uygulama ajanındaki gibi.",
+   "fill": "green",
+   "size": "m",
+   "page": "studyo"
+  },
+  "t-hesap": {
+   "x": 0,
+   "y": -300,
+   "text": "Hesap, ödeme, MCP",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "hesap"
+  },
+  "n-hesap": {
+   "x": 6080,
+   "y": 0,
+   "w": 360,
+   "text": "Ödeme Paddle penceresinde olur; fatura ve vergi Paddle’dadır. MCP bağlantısı admin panelinin bağlayıcısından ayrı bir sunucudur.",
+   "fill": "green",
+   "size": "m",
+   "page": "hesap"
+  }
+ },
+ "designSystems": []
+}

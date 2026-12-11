@@ -1,0 +1,52 @@
+<!-- @dsCard group="Controls" height=560 subtitle="Chips, segmented, sliders, switches" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Choices — preview</title>
+<style>
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-Regular.ttf");font-weight:400;font-display:block}
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-Medium.ttf");font-weight:500;font-display:block}
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-SemiBold.ttf");font-weight:600;font-display:block}
+@font-face{font-family:"Poppins";src:url("../../../../app/assets/fonts/Poppins-Bold.ttf");font-weight:700;font-display:block}
+
+*{box-sizing:border-box}
+body{margin:0;background:#000000;color:#FFFFFF;font-family:'Poppins',-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;padding:0;margin:0;text-align:inherit}
+.card{width:960px;padding:40px 44px}
+.kicker{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B1F75D;font-weight:600;margin:0 0 8px}
+h1{font-size:32px;line-height:40px;font-weight:600;margin:0 0 8px}
+.sub{font-size:15px;line-height:23px;color:#90939E;margin:0 0 28px;max-width:780px}
+.panel{background:#202020;border:1px solid #2A2A2A;border-radius:18px;padding:22px;position:relative}
+.mono{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11.5px;color:#90939E}
+.cap{font-size:12px;color:#90939E;margin-top:10px}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:9px 10px;border-bottom:1px solid #2A2A2A;font-size:13px;vertical-align:top}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#90939E;font-weight:500}
+
+
+.lbl{font-size:11px;line-height:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#90939E}
+.h1{font-size:28px;line-height:36px;font-weight:600;color:#FFFFFF}
+.h2{font-size:20px;line-height:28px;font-weight:600;color:#FFFFFF}
+.h3{font-size:16px;line-height:24px;font-weight:600;color:#D8DBE5}
+.b{font-size:13px;line-height:19px;font-weight:400;color:#90939E}
+.btn-g{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 18px;border-radius:100px;background:#B1F75D;color:#1C1C1C;font-weight:600;font-size:15px;white-space:nowrap;box-sizing:border-box}
+.btn-s{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:100px;background:#2A2A2A;color:#FFFFFF;font-weight:500;font-size:14px;white-space:nowrap;box-sizing:border-box}
+.chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 13px;border-radius:100px;background:#2A2A2A;border:1px solid #333333;font-size:12.5px;font-weight:500;color:#D8DBE5;white-space:nowrap;box-sizing:border-box}
+.chip.on{background:#B1F75D1A;border-color:#B1F75D;color:#B1F75D}
+.seg{display:flex;padding:3px;gap:3px;border-radius:12px;background:#000000;border:1px solid #2A2A2A}
+.seg>span{flex:1;display:flex;align-items:center;justify-content:center;height:30px;border-radius:9px;font-size:12.5px;font-weight:500;color:#90939E;white-space:nowrap}
+.seg>span.on{background:#2A2A2A;color:#FFFFFF}
+.row{display:flex;align-items:center;gap:12px}
+.sep{height:1px;background:#2A2A2A}
+.kbd{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:5px;background:#383838;color:#D8DBE5;font-size:11px;font-weight:500;box-sizing:border-box}
+.tip{position:absolute;padding:6px 10px;border-radius:8px;background:#F2F2F2;color:#1C1C1C;font-size:12px;font-weight:500;white-space:nowrap;box-shadow:0 6px 20px #0006}
+.scrim{position:absolute;inset:0;background:#000000A6}
+
+</style>
+</head>
+<body>
+<div class="card"><p class="kicker">Controls</p><h1>Choices</h1><p class="sub">Bir kez seçilen her şey: sekmeler segmented, filtreler chip, değerler slider. iPad'de slider'lar inspector genişliğinde (280 pt) ve klavye ok tuşlarıyla da değişir.</p><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px"><div class="panel"><div class="lbl" style="margin-bottom: 12px">Chips</div><div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="chip on">Shorts &amp; posts</span><span class="chip ">Stories</span><span class="chip ">Video edits</span></div><div class="lbl" style="margin: 20px 0 12px">Segmented</div><div class="seg" style="width: 380px; box-sizing: border-box"><span class="on">Clip</span><span class="">Adjust</span><span class="">Filters</span><span class="">Zoom</span></div></div><div class="panel"><div class="lbl" style="margin-bottom: 12px">Slider</div><div style="width: 380px"><div style="display: flex; justify-content: space-between; align-items: center; height: 18px; margin-bottom: 9px"><span style="font-size: 12.5px; color: #90939E">Volume</span><span style="font-size: 12px; color: #D8DBE5; font-weight: 500">80%</span></div><div style="position: relative; height: 4px; border-radius: 2px; background: #383838"><span style="position: absolute; left: 0; width: 304.0px; top: 0; height: 4px; border-radius: 2px; background: #B1F75D"></span><span style="position: absolute; left: 294.0px; top: -8px; width: 20px; height: 20px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 1px 4px #0008"></span></div></div><div style="height: 16px"></div><div style="width: 380px"><div style="display: flex; justify-content: space-between; align-items: center; height: 18px; margin-bottom: 9px"><span style="font-size: 12.5px; color: #90939E">Temperature</span><span style="font-size: 12px; color: #D8DBE5; font-weight: 500">+12</span></div><div style="position: relative; height: 4px; border-radius: 2px; background: #383838"><span style="position: absolute; left: 189.0px; top: -3px; width: 2px; height: 10px; background: #464646"></span><span style="position: absolute; left: 190.0px; width: 45.599999999999994px; top: 0; height: 4px; border-radius: 2px; background: #B1F75D"></span><span style="position: absolute; left: 225.6px; top: -8px; width: 20px; height: 20px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 1px 4px #0008"></span></div></div><div class="lbl" style="margin: 20px 0 12px">Switch</div><div style="display: flex; gap: 14px"><span role="switch" aria-checked="true" style="position: relative; display: inline-block; width: 46px; height: 28px; border-radius: 14px; background: #B1F75D; flex: none"><span style="position: absolute; top: 3px; right: 3px; width: 22px; height: 22px; border-radius: 50%; background: #1C1C1C"></span></span><span role="switch" aria-checked="false" style="position: relative; display: inline-block; width: 46px; height: 28px; border-radius: 14px; background: #383838; flex: none"><span style="position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF"></span></span></div></div></div></div>
+</body>
+</html>
